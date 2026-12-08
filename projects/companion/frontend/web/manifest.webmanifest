@@ -1,0 +1,17 @@
+{
+  "name": "Companion — Your Personal Space",
+  "short_name": "Companion",
+  "description": "A thoughtful companion for your goals, plans, and everyday questions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#f7f6f2",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

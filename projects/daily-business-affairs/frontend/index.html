@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Business Daily Brief</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Daily current affairs</p>
+          <h1>Business Daily Brief</h1>
+        </div>
+        <div class="date-chip" id="dateChip"></div>
+      </header>
+
+      <nav class="tab-bar" aria-label="Current affairs tabs">
+        <button class="tab-button active" data-tab="india" aria-selected="true">
+          India
+        </button>
+        <button
+          class="tab-button"
+          data-tab="international"
+          aria-selected="false"
+        >
+          International
+        </button>
+      </nav>
+
+      <main>
+        <section class="summary-strip">
+          <div class="summary-card">
+            <span>Deals tracked</span>
+            <strong id="dealCount">0</strong>
+          </div>
+          <div class="summary-card">
+            <span>Top theme</span>
+            <strong id="topTheme">M&A</strong>
+          </div>
+          <div class="summary-card">
+            <span>Focus</span>
+            <strong>Business deals</strong>
+          </div>
+        </section>
+
+        <section
+          id="marketPulse"
+          class="market-overview"
+          aria-live="polite"
+        ></section>
+        <section id="newsList" class="news-list" aria-live="polite"></section>
+        <nav id="pagination" class="pagination" aria-label="News pages"></nav>
+      </main>
+    </div>
+
+    <dialog
+      id="storyDialog"
+      class="story-dialog"
+      aria-labelledby="storyDialogTitle"
+    >
+      <button
+        id="closeStoryDialog"
+        class="dialog-close"
+        type="button"
+        aria-label="Close article details"
+      >
+        &times;
+      </button>
+      <div id="storyDialogContent"></div>
+    </dialog>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>

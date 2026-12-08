@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Companion",
+    "description": "A thoughtful space for goals, plans, and everyday questions.",
+    "url": "http://localhost:5174/",
+    "category": "Personal"
+  },
+  {
+    "name": "Daily Business Affairs",
+    "description": "A daily brief of Indian and international business news.",
+    "url": "http://localhost:5175/",
+    "category": "News"
+  },
+  {
+    "name": "The Edible Cart",
+    "description": "An eco tableware storefront with a demo-ready shopping experience.",
+    "url": "http://localhost:5176/",
+    "category": "Shop"
+  },
+  {
+    "name": "SpendWise",
+    "description": "A personal finance dashboard for tracking spending and budgets.",
+    "url": "http://localhost:5178/",
+    "category": "Finance"
+  }
+]

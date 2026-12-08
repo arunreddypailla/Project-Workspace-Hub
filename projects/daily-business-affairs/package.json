@@ -1,0 +1,16 @@
+{
+  "name": "daily-business-affairs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "dev:backend": "node --input-type=module --eval \"process.env.PORT='8083'; import('./backend/server.js')\"",
+    "dev:frontend": "node --input-type=module --eval \"process.env.PORT='5175'; import('./frontend-server.js')\"",
+    "dev": "npm run dev:backend"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}

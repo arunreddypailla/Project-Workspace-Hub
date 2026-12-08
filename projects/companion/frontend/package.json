@@ -1,0 +1,8 @@
+{
+  "name": "companion-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js"
+  }
+}

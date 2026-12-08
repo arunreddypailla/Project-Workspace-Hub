@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "skipLibCheck": true,
+    "lib": ["ES2022", "DOM"],
+    "types": ["node"],
+    "outDir": "."
+  },
+  "files": [
+    "./backend/http-server.ts",
+    "./backend/news-service.ts",
+    "./backend/server-config.ts",
+    "./backend/server-text.ts",
+    "./backend/server-types.ts",
+    "./backend/server.ts",
+    "./backend/summary-service.ts",
+    "./frontend/script.ts",
+    "./frontend/types/news.ts",
+    "./frontend/utils/html.ts",
+    "./frontend/components/market-panel.ts",
+    "./frontend/components/story-card.ts",
+    "./frontend/pages/news-dashboard.ts"
+  ]
+}

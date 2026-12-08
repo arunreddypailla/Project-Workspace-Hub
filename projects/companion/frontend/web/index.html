@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="A thoughtful companion for your goals, plans, and everyday questions.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Companion — a little more intentional</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Companion home">
+        <span class="brand-mark" aria-hidden="true">c</span>
+        <span>companion<span class="brand-period">.</span></span>
+      </a>
+      <div class="nav-label">YOUR SPACE</div>
+      <nav class="main-nav">
+        <a class="nav-link active" href="#home"><span class="nav-icon" aria-hidden="true">⌂</span> Today</a>
+        <a class="nav-link" href="#goals"><span class="nav-icon" aria-hidden="true">◎</span> My goals</a>
+        <a class="nav-link" href="#schedule"><span class="nav-icon" aria-hidden="true">▦</span> My plan</a>
+        <a class="nav-link" href="#chat"><span class="nav-icon" aria-hidden="true">✳</span> Ask Companion</a>
+      </nav>
+      <div class="sidebar-note">
+        <span class="note-sparkle" aria-hidden="true">✳</span>
+        <p>Small steps, taken consistently, add up to extraordinary things.</p>
+        <span class="note-caption">A NOTE FOR YOU</span>
+      </div>
+      <div class="sidebar-footer"><span class="status-dot"></span> Your space, just for you</div>
+    </aside>
+
+    <main id="home" class="main-content">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">c</span> companion<span class="brand-period">.</span></div>
+        <span class="topbar-date" id="today-date"></span>
+        <a class="avatar" href="#goals" aria-label="Go to your goals">Y</a>
+      </header>
+
+      <section class="welcome">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> YOUR PERSONAL SPACE</p>
+          <h1 id="greeting">Make today <em>count.</em></h1>
+          <p class="welcome-copy">A little clarity goes a long way. Let’s make room for what matters to you.</p>
+        </div>
+        <div class="welcome-art" aria-hidden="true">
+          <span class="art-sun"></span><span class="art-hill art-hill-back"></span><span class="art-hill art-hill-front"></span>
+          <span class="art-star star-one">✳</span><span class="art-star star-two">✦</span>
+        </div>
+      </section>
+
+      <section class="day-summary" aria-label="Your day at a glance">
+        <div class="summary-item"><span class="summary-icon lavender" aria-hidden="true">◎</span><span><strong id="goal-count">0</strong><small>active goals</small></span></div>
+        <span class="summary-divider" aria-hidden="true"></span>
+        <div class="summary-item"><span class="summary-icon peach" aria-hidden="true">▦</span><span><strong id="event-count">0</strong><small>plans today</small></span></div>
+        <span class="summary-divider" aria-hidden="true"></span>
+        <div class="summary-message"><span aria-hidden="true">✦</span> Progress, not perfection.</div>
+      </section>
+
+      <div class="dashboard-grid">
+        <div class="primary-column">
+          <section class="panel goals-panel" id="goals">
+            <div class="panel-heading">
+              <div><p class="eyebrow">THE BIG PICTURE</p><h2>Your goals</h2></div>
+              <span class="heading-icon lavender" aria-hidden="true">◎</span>
+            </div>
+            <p class="panel-description">Keep the things you care about in sight. You can start with one.</p>
+            <form id="goal-form" class="add-form">
+              <label class="sr-only" for="goal-input">Add a personal goal</label>
+              <input id="goal-input" name="goal" maxlength="160" placeholder="What would you like to work toward?" required>
+              <button class="button button-dark" type="submit"><span aria-hidden="true">＋</span> Add goal</button>
+            </form>
+            <ul id="goal-list" class="goal-list" aria-live="polite"></ul>
+            <p id="goal-empty" class="empty-state">Your next chapter can start with a single intention.</p>
+          </section>
+
+          <section class="panel schedule-panel" id="schedule">
+            <div class="panel-heading">
+              <div><p class="eyebrow">MAKE SPACE FOR IT</p><h2>Today’s plan</h2></div>
+              <span class="heading-icon peach" aria-hidden="true">▦</span>
+            </div>
+            <p class="panel-description">A gentle plan for your day. These plans are saved on this device.</p>
+            <form id="event-form" class="add-form event-form">
+              <label class="sr-only" for="event-title">Plan title</label>
+              <input id="event-title" name="title" maxlength="120" placeholder="Add a plan or appointment" required>
+              <label class="sr-only" for="event-time">Plan time</label>
+              <input id="event-time" name="time" type="time" aria-label="Plan time" required>
+              <button class="button button-light" type="submit" aria-label="Add plan">＋</button>
+            </form>
+            <ul id="event-list" class="event-list" aria-live="polite"></ul>
+            <p id="event-empty" class="empty-state">No plans yet. Add something you’d like to make time for.</p>
+            <p class="privacy-note"><span aria-hidden="true">⌑</span> This is a personal plan, not synced with Apple Calendar yet.</p>
+          </section>
+        </div>
+
+        <aside class="coach-column">
+          <section class="panel chat-panel" id="chat">
+            <div class="chat-heading">
+              <div class="companion-avatar" aria-hidden="true">c</div>
+              <div><h2>Your Companion</h2><p><span class="status-dot"></span> Here when you need a thought partner</p></div>
+            </div>
+            <div class="chat-intro">
+              <span class="chat-sparkle" aria-hidden="true">✳</span>
+              <p>Hi there. What’s on your mind? We can think something through, make a plan, or simply start with one small step.</p>
+            </div>
+            <div id="chat-messages" class="chat-messages" aria-live="polite" aria-label="Conversation"></div>
+            <div class="suggestion-label">A FEW PLACES TO BEGIN</div>
+            <div class="suggestions">
+              <button class="suggestion" type="button" data-prompt="Help me choose one meaningful priority for today.">Help me focus today <span aria-hidden="true">↗</span></button>
+              <button class="suggestion" type="button" data-prompt="I have a goal but feel overwhelmed. Help me turn it into a realistic first step.">Break down a big goal <span aria-hidden="true">↗</span></button>
+              <button class="suggestion" type="button" data-prompt="I feel a little stuck. Ask me a thoughtful question to help me find clarity.">I feel a little stuck <span aria-hidden="true">↗</span></button>
+            </div>
+            <form id="chat-form" class="chat-input-form">
+              <label class="sr-only" for="chat-input">Message your Companion</label>
+              <textarea id="chat-input" rows="1" maxlength="4000" placeholder="Share what’s on your mind..." required></textarea>
+              <button id="send-button" class="send-button" type="submit" aria-label="Send message"><span aria-hidden="true">↑</span></button>
+            </form>
+            <p class="chat-footnote">Thoughtful support, not a substitute for professional advice.</p>
+          </section>
+        </aside>
+      </div>
+      <footer class="page-footer"><span>Made for your real life.</span><span>Your goals and plans stay on this device.</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

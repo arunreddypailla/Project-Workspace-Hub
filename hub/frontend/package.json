@@ -1,0 +1,9 @@
+﻿{
+  "name": "projects-hub-workspace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js"
+  }
+}
+

@@ -1,0 +1,8 @@
+{
+  "name": "daily-business-affairs-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --input-type=module --eval \"process.env.PORT='5175'; import('../frontend-server.js')\""
+  }
+}

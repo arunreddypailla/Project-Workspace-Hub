@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Run All" type="CompoundRunConfigurationType" folderName="Run All">
+    <toRun name="Companion Backend" type="GradleRunConfiguration" />
+    <toRun name="Hub Backend" type="GradleRunConfiguration" />
+    <toRun name="The Edible Cart Backend" type="MavenRunConfiguration" />
+    <toRun name="Companion Frontend" type="Unknown" />
+    <toRun name="Daily Business Affairs Backend" type="Unknown" />
+    <toRun name="Daily Business Affairs Frontend" type="Unknown" />
+    <toRun name="Hub Frontend" type="Unknown" />
+    <toRun name="The Edible Cart Frontend" type="Unknown" />
+    <method v="2" />
+  </configuration>
+</component>

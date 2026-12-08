@@ -1,0 +1,12 @@
+{
+  "name": "daily-business-affairs-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --input-type=module --eval \"process.env.PORT='8083'; import('./server.js')\""
+  },
+  "dependencies": {
+    "@extractus/article-extractor": "^9.0.1",
+    "fast-xml-parser": "^5.2.5"
+  }
+}
